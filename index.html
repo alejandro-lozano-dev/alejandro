@@ -51,7 +51,7 @@
         } catch (e) {}
       })();
     </script>
-    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css?v=10">
     <link rel="icon" href="./images/m.png">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌐</text></svg>">
   </head>
@@ -65,10 +65,11 @@
         <path d="M12 2.5v2.2M12 19.3v2.2M4.7 4.7l1.6 1.6M17.7 17.7l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.7 19.3l1.6-1.6M17.7 6.3l1.6-1.6"></path>
       </svg>
     </button>
+    <a href="blog.html" class="blog-pill">Blog</a>
     <!-- Network Background -->
     <canvas id="network-bg" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none;"></canvas>
     
-    <table style="width:100%;max-width:900px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+    <table style="width:100%;max-width:1080px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
       <tbody>
         <tr style="padding:0px">
           <td style="padding:0px">
@@ -131,8 +132,8 @@
                           alt="Alejandro Lozano headshot">
                       </a>
                     </div>
-                    <p>Hello! I am Ale. I am a 5th-year PhD candidate at the <a href="https://ai.stanford.edu/">Stanford Artificial Intelligence Laboratory (SAIL)</a>, where I work on vision-language foundation models. I am fortunate to be advised by <a href="https://ai.stanford.edu/~syyeung/">Serena Yeung-Levy</a> and supported by the <a href="https://arcinstitute.org/">Arc Institute</a>. I am deeply grateful to Anthropic, NVIDIA, Amazon, NIH (RO1) and Stanford HAI for believing in our team's mission generously funding our research.</p>
-                    <p>During my PhD, I worked part-time at Microsoft Research under the supervision of <a href="https://www.linkedin.com/in/hoifung-poon-9559943/">Hoifung Poon</a>, an amazing leader, with mentorship from the incredible Jeya Maria Jose, a once-in-a-lifetime researcher. I am deeply grateful to both of them for their  support.</p>
+                    <p>Hello! I am Ale. I am a 5th-year PhD candidate at the <a href="https://ai.stanford.edu/">Stanford Artificial Intelligence Laboratory (SAIL)</a>, where I study biomedical vision-language foundation models and retrieval-augmentation. I am fortunate to be advised by <a href="https://ai.stanford.edu/~syyeung/">Serena Yeung-Levy</a> and supported by the <a href="https://arcinstitute.org/">Arc Institute</a>. I am deeply grateful to Anthropic, NVIDIA, Amazon, NIH (RO1) and Stanford HAI for believing in our team's mission generously funding our research.</p>
+                    <p>During my PhD, I interned at Microsoft Research under the supervision of <a href="https://www.linkedin.com/in/hoifung-poon-9559943/">Dr. Hoifung Poon</a> (now Chief AI officer at recursion) and at Microsoft A.I. under the supervision of <a href="https://jeya-maria-jose.github.io/">Dr. Jeya Maria Jose</a>.</p>
                     <p>Additionally, I am an editor for the Multimodal AI for Scientific Research chapter of the <a href="https://hai.stanford.edu/ai-index">AI Index</a> and a former student lead for <a href="https://ai4all.spcs.stanford.edu/">AI4ALL</a> at Stanford, where I led the Medical AI section.</p>  
                     <p>
                       <span id="work-focus"></span>
@@ -156,6 +157,7 @@
                       <a href="https://github.com/alejandro-lozano-dev">Github</a> &nbsp;/&nbsp;
                       <a href="https://www.linkedin.com/in/ale9806/">LinkedIn</a>  &nbsp;/&nbsp;
                       <a href="https://x.com/Ale9806_">Twitter</a> &nbsp;/&nbsp;
+                      <a href="blog.html">Blog</a>
                     </p>
                   </td>
                   <td style="padding:20px 2.5%;width:30%;max-width:30%" class="profile-photo-cell">
@@ -196,6 +198,13 @@
                   <td style="padding:20px 2.5%;width:100%;vertical-align:middle">
                     <h2>Recent News</h2>
                     <ul class="news-list">
+
+                <li class="news-item">
+                  <span class="news-date">[November 2026]</span>
+                  <span class="news-content">
+                    A tiny reproduction of our doctoral work: <a href="https://minwoosun.github.io/biomedica-website/">BIOMEDICA</a> is officially a part of <a href="https://rsi-benchmark.com/">RSI Bench</a>. Only 50 tasks were selected!!! :) congrats Min et al!
+                  </span>
+                </li>
 
                 <li class="news-item">
                   <span class="news-date">[August 2026]</span>
@@ -289,14 +298,53 @@
             <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;" class="papers-table">
               <tbody>
 
-                <!-- Paper: MMBU -->
+                <!-- Paper: BiomedEureka -->
                 <tr bgcolor="#ffffff" class="paper-item">
-                  <td style="padding:20px;width:25%;vertical-align:middle">
-                    <div class="one">
-                      <img src='images/fig_mmbu.png' width="200">
+                  <td style="padding:20px;width:32%;vertical-align:middle">
+                    <div class="one paper-anim">
+                      <iframe id="biomedeureka-fig" class="fig-narrow" src="images/biomedeureka/overview.html?v=10" title="BiomedEureka: the model interacts with the patient population" scrolling="no" style="width:100%;height:auto;aspect-ratio:626/362;border:0;display:block;background:#fff"></iframe>
+                      <iframe id="biomedeureka-fig-wide" class="fig-wide" src="images/biomedeureka/overview.html?wide=1&v=6" title="BiomedEureka overview" scrolling="no" style="width:100%;height:120px;border:0;display:block;background:#fff"></iframe>
                     </div>
                   </td>
-                  <td style="padding:20px;width:75%;vertical-align:middle">
+                  <td style="padding:20px;width:68%;vertical-align:middle">
+                    <a href="https://alejandro-lozano-dev.github.io/BiomedEureka/">
+                    <span class="papertitle">BiomedEureka: Turning Real-World Patient Journeys into a Self-Improving Biomedical Discovery Engine</span>
+                    </a>
+                    <br>
+                    <strong>Alejandro Lozano</strong>*,
+                    Jeya Maria Jose Valanarasu*,
+                    Peniel Argaw*,
+                    Timothy Ossowski,
+                    Cliff Wong,
+                    Naoto Usuyama,
+                    Maximilian Rokuss,
+                    Ryan D'Cunha,
+                    Akira Nishii,
+                    Brian Piening,
+                    Tristan Naumann,
+                    Serena Yeung-Levy,
+                    Carlo Bifulco,
+                    Hoifung Poon
+                    <br>
+                    <em>arXiv 2026</em>
+                    <br>
+                        <a href="https://alejandro-lozano-dev.github.io/BiomedEureka/">project page</a> /
+                        <a href="https://arxiv.org/abs/2612.10515">paper</a> /
+                        <a href="https://alejandro-lozano-dev.github.io/BiomedEureka/blog.html">blog</a>
+                    <br>
+                    <p></p>
+                    We present BiomedEureka, a self-improving framework that turns real-world patient journeys into a biomedical discovery engine, using observed clinical outcomes as verifiable rewards for reinforcement learning. Trained from an open 27B model on more than 36,000 oncology patients, it finds more than twice as many statistically supported biomarker–survival associations as frontier models, and 82% have no prior report in the literature.
+                  </td>
+                </tr>
+
+                <!-- Paper: MMBU -->
+                <tr bgcolor="#ffffff" class="paper-item">
+                  <td style="padding:20px;width:32%;vertical-align:middle">
+                    <div class="one">
+                      <img src='images/fig_mmbu_challenge.jpg' width="200" alt="MMBU challenge mosaic">
+                    </div>
+                  </td>
+                  <td style="padding:20px;width:68%;vertical-align:middle">
                     <a href="https://alejandro-lozano-dev.github.io/MMBU-Website/">
                     <span class="papertitle">MMBU: A Massive Multi-modal Biomedical Understanding Benchmark to Probe the Perception Capabilities of Vision-Language Models</span>
                     </a>
@@ -325,7 +373,7 @@
                     <br>
                         <a href="https://alejandro-lozano-dev.github.io/MMBU-Website/">project page</a> /
                         <a href="https://arxiv.org/abs/2606.06696">paper</a> /
-                        <a href="https://arxiv.org/abs/2606.06696"> Challenge (TBD) </a>
+                        <a href="https://akiranishii.github.io/mmbu-challenge/">challenge</a>
                     <br>
 
                     <p></p>
@@ -335,12 +383,13 @@
 
                 <!-- Paper: Biomedica  -->
                 <tr bgcolor="#ffffff" class="paper-item">
-                  <td style="padding:20px;width:25%;vertical-align:middle">
+                  <td style="padding:20px;width:32%;vertical-align:middle">
                     <div class="one">
-                      <img src='images/fig-biomedica.jpeg' width="200">
+                      <img src='images/fig-biomedica.jpeg' width="200" alt="BIOMEDICA data map">
+                      <div class="fig-label">BIOMEDICA</div>
                     </div>
                   </td>
-                  <td style="padding:20px;width:75%;vertical-align:middle">
+                  <td style="padding:20px;width:68%;vertical-align:middle">
                     <a href="https://minwoosun.github.io/biomedica-website/">
                     <span class="papertitle">BIOMEDICA: An Open Biomedical Image-Caption Archive, Dataset, and Vision-Language Models Derived from Scientific Literature</span>
                     </a>
@@ -376,12 +425,12 @@
 
                     <!-- Paper: SR -->
                    <tr bgcolor="#ffffff" class="paper-item">
-                    <td style="padding:20px;width:25%;vertical-align:middle">
+                    <td style="padding:20px;width:32%;vertical-align:middle">
                      <div class="one" >
-                          <img src='images/med_evidence.png' width="200" style="padding-top: 30px;">
+                          <img src='images/fig_medevidence_5a.svg?v=3' width="200" alt="Model accuracy as a function of evidence certainty">
                     </div>
                     </td>
-                    <td style="padding:20px;width:75%;vertical-align:middle">
+                    <td style="padding:20px;width:68%;vertical-align:middle">
                       <a href="https://arxiv.org/abs/2505.22787">
                       <span class="papertitle">Can Large Language Models Match the Conclusions of Systematic Reviews?</span>
                       </a>
@@ -412,12 +461,12 @@
 
                 <!-- Paper: MicroVQA  -->
                 <tr bgcolor="#ffffff" class="paper-item">
-                  <td style="padding:20px;width:25%;vertical-align:middle">
+                  <td style="padding:20px;width:32%;vertical-align:middle">
                     <div class="one">
                       <img src='images/fig_microvqa.png'   width="200">
                     </div>
                   </td>
-                  <td style="padding:20px;width:75%;vertical-align:middle">
+                  <td style="padding:20px;width:68%;vertical-align:middle">
                     <a href="assets/microvqa.pdf">
                     <span class="papertitle">MicroVQA: A Multimodal Reasoning Benchmark for Microscopy-Based Scientific Research</span>
                     </a>
@@ -463,12 +512,12 @@
 
                    <!-- Paper: TTE -->
                    <tr bgcolor="#ffffff" class="paper-item">
-                    <td style="padding:20px;width:25%;vertical-align:middle">
+                    <td style="padding:20px;width:32%;vertical-align:middle">
                       <div class="one">
                         <img src='images/tte.png'   width="200" style="padding-top: 25px;">
                       </div>
                     </td>
-                    <td style="padding:20px;width:75%;vertical-align:middle">
+                    <td style="padding:20px;width:68%;vertical-align:middle">
                       <a href="https://arxiv.org/pdf/2411.09361">
                       <span class="papertitle">Time-to-Event Pretraining for 3D Medical Imaging</span>
                       </a>
@@ -496,12 +545,12 @@
 
                       <!-- Paper: Video Action Differencing  -->
                       <tr bgcolor="#ffffff" class="paper-item">
-                        <td style="padding:20px;width:25%;vertical-align:middle">
+                        <td style="padding:20px;width:32%;vertical-align:middle">
                           <div class="one">
                             <img src='images/fig1_left-viddiff.jpg'   width="200">
                           </div>
                         </td>
-                        <td style="padding:20px;width:75%;vertical-align:middle">
+                        <td style="padding:20px;width:68%;vertical-align:middle">
                           <a href="https://arxiv.org/abs/2503.07860">
                           <span class="papertitle">Video Action Differencing</span>
                           </a>
@@ -530,12 +579,12 @@
         
                 <!-- Paper: MicroBench -->
                 <tr bgcolor="#ffffff" class="paper-item">
-                  <td style="padding:20px;width:25%;vertical-align:middle">
+                  <td style="padding:20px;width:32%;vertical-align:middle">
                     <div class="one">
                       <img src='images/fig_ubench.jpg'   width="200">
                     </div>
                   </td>
-                  <td style="padding:20px;width:75%;vertical-align:middle">
+                  <td style="padding:20px;width:68%;vertical-align:middle">
                     <a href="https://ale9806.github.io/uBench-website/">
                     <span class="papertitle">Micro-Bench: A Vision-Language Benchmark for Microscopy Understanding</span>
                     </a>
@@ -566,12 +615,12 @@
 
                        <!-- Paper: Medalign -->
                 <tr bgcolor="#ffffff" class="paper-item">
-                  <td style="padding:20px;width:25%;vertical-align:middle">
+                  <td style="padding:20px;width:32%;vertical-align:middle">
                     <div class="one">
                       <img src='images/medalign.png'   width="200" style="padding-top: -20px;">
                     </div>
                   </td>
-                  <td style="padding:20px;width:75%;vertical-align:middle">
+                  <td style="padding:20px;width:68%;vertical-align:middle">
                     <a href="https://som-shahlab.github.io/medalign-website/">
                     <span class="papertitle">Medalign: A clinician-generated dataset for instruction following with electronic medical records</span>
                     </a>
@@ -595,12 +644,12 @@
                 
                 <!-- Paper: CLINFO  -->
                 <tr bgcolor="#ffffff" class="paper-item">
-                  <td style="padding:20px;width:25%;vertical-align:middle">
+                  <td style="padding:20px;width:32%;vertical-align:middle">
                     <div class="one">
-                      <img src='images/clinfo.png'   width="200">
+                      <img src='images/fig_clinfo_summary.svg' width="200" alt="Clinfo.ai pipeline: question, query, retrieve, filter, synthesize, answer with citations">
                     </div>
                   </td>
-                  <td style="padding:20px;width:75%;vertical-align:middle">
+                  <td style="padding:20px;width:68%;vertical-align:middle">
                     <a href="https://www.worldscientific.com/doi/abs/10.1142/9789811286421_0002">
                     <span class="papertitle">Clinfo. ai: An open-source retrieval-augmented large language model system for answering medical questions using scientific literature</span>
                     </a>
@@ -624,12 +673,12 @@
 
                 <!-- Paper: O2vae  -->
                 <tr bgcolor="#ffffff" class="paper-item">
-                  <td style="padding:20px;width:25%;vertical-align:middle">
+                  <td style="padding:20px;width:32%;vertical-align:middle">
                     <div class="one">
-                      <img src='images/fig_o2vae.png'   width="200">
+                      <img src='images/fig_o2vae_rotation.webp' width="200" alt="A rotating cell changes a standard encoder's representation but not the O2-invariant encoder's">
                     </div>
                   </td>
-                  <td style="padding:20px;width:75%;vertical-align:middle">
+                  <td style="padding:20px;width:68%;vertical-align:middle">
                     <a href="https://www.nature.com/articles/s41467-024-45362-4">
                     <span class="papertitle">Orientation-invariant autoencoders learn robust representations for shape profiling of cells and organelles</span>
                     </a>
@@ -680,12 +729,12 @@
             <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
               <tbody>
                 <tr bgcolor="#ffffff" class="report-item">
-                  <td style="padding:20px;width:25%;vertical-align:middle">
+                  <td style="padding:20px;width:32%;vertical-align:middle">
                     <div class="one">
                       <img src="images/aireport2026.png" alt="AI Index Report 2026" style="width:100%; max-width:160px; height:auto; display:block;">
                     </div>
                   </td>
-                  <td style="padding:20px;width:75%;vertical-align:middle">
+                  <td style="padding:20px;width:68%;vertical-align:middle">
                     <a href="https://hai.stanford.edu/ai-index/2026-ai-index-report">
                       <span class="papertitle">AI Index Report 2026</span>
                     </a>
@@ -702,12 +751,12 @@
                   </td>
                 </tr>
                 <tr bgcolor="#ffffff" class="report-item">
-                  <td style="padding:20px;width:25%;vertical-align:middle">
+                  <td style="padding:20px;width:32%;vertical-align:middle">
                     <div class="one">
                       <img src="images/aireport2025.jpg" alt="AI Index Report 2025" style="width:100%; max-width:160px; height:auto; display:block;">
                     </div>
                   </td>
-                  <td style="padding:20px;width:75%;vertical-align:middle">
+                  <td style="padding:20px;width:68%;vertical-align:middle">
                     <a href="https://hai.stanford.edu/ai-index/2025-ai-index-report">
                       <span class="papertitle">AI Index Report 2025</span>
                     </a>
