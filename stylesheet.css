@@ -78,7 +78,9 @@
   --shadow: rgba(0, 0, 0, 0.08);
   --hover-shadow: rgba(26, 115, 232, 0.1);
   --highlight: #ffffd0;
-  --map-bg: #f5f7fa;
+  --map-bg: #e9f0f8;
+  --map-land: #ffffff;
+  --map-line: #b9c6d6;
   --carousel: #1a73e8;
   --indicator: #ccc;
   color-scheme: light;
@@ -100,6 +102,8 @@ html.night {
   --hover-shadow: rgba(126, 182, 255, 0.18);
   --highlight: #3d3514;
   --map-bg: #10182a;
+  --map-land: #2b3a58;
+  --map-line: #4a5d85;
   --carousel: #7eb6ff;
   --indicator: #4a5568;
   color-scheme: dark;
@@ -267,6 +271,19 @@ h2 {
 
 .paper-item .one.paper-anim .fig-wide {
   display: none !important;
+}
+
+.paper-item .one > a.paper-pdf {
+  display: block;
+  width: 100%;
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.paper-item .one > a.paper-pdf:hover,
+.paper-item .one > a.paper-pdf:focus-visible {
+  opacity: 0.85;
 }
 
 .fig-label {
@@ -468,6 +485,39 @@ html.night .profile-row {
 
 .profile-photo--rect {
   border-radius: 0 !important;
+}
+
+/* Christmas hat on profile photos (positions are % of the photo) */
+.xmas-photo {
+  position: relative;
+  display: block;
+}
+
+.xmas-photo .profile-photo {
+  display: block;
+}
+
+.xmas-hat {
+  position: absolute;
+  left: 35.6%;
+  top: -5.3%;
+  width: 30%;
+  height: auto;
+  transform-origin: 46.7% 84.6%;
+  pointer-events: none;
+}
+
+.xmas-photo--group .xmas-hat {
+  left: 22.9%;
+  top: 17.8%;
+  width: 19%;
+  transform: rotate(12deg);
+}
+
+@media (max-width: 768px) {
+  .xmas-photo {
+    display: inline-block;
+  }
 }
 
 /* Responsive adjustments */
@@ -744,6 +794,17 @@ html.night .report-item:hover {
   text-align: center;
   margin-top: 10px;
   font-size: 12px;
+  color: var(--muted);
+}
+
+#visitor-map .map-land {
+  fill: var(--map-land);
+  fill-opacity: 1;
+  stroke: var(--map-line);
+}
+
+html.night #visitor-map .leaflet-control-attribution {
+  background: var(--card);
   color: var(--muted);
 }
 

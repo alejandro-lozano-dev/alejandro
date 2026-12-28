@@ -51,7 +51,7 @@
         } catch (e) {}
       })();
     </script>
-    <link rel="stylesheet" type="text/css" href="stylesheet.css?v=10">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css?v=13">
     <link rel="icon" href="./images/m.png">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌐</text></svg>">
   </head>
@@ -123,17 +123,18 @@
                       })();
                     </script>
                     <div class="profile-photo-mobile">
-                      <a href="images/alejandro.jpg">
+                      <a class="xmas-photo" href="images/alejandro.jpg">
                         <img 
                           style="width:100%; max-width:100%; border-radius:50%;" 
                           alt="profile photo" 
                           src="images/alejandro.jpg" 
                           class="hoverZoomLink profile-photo" 
                           alt="Alejandro Lozano headshot">
+                        <img class="xmas-hat" src="images/xmas-hat.svg?v=1" alt="" aria-hidden="true">
                       </a>
                     </div>
                     <p>Hello! I am Ale. I am a 5th-year PhD candidate at the <a href="https://ai.stanford.edu/">Stanford Artificial Intelligence Laboratory (SAIL)</a>, where I study biomedical vision-language foundation models and retrieval-augmentation. I am fortunate to be advised by <a href="https://ai.stanford.edu/~syyeung/">Serena Yeung-Levy</a> and supported by the <a href="https://arcinstitute.org/">Arc Institute</a>. I am deeply grateful to Anthropic, NVIDIA, Amazon, NIH (RO1) and Stanford HAI for believing in our team's mission generously funding our research.</p>
-                    <p>During my PhD, I interned at Microsoft Research under the supervision of <a href="https://www.linkedin.com/in/hoifung-poon-9559943/">Dr. Hoifung Poon</a> (now Chief AI officer at recursion) and at Microsoft A.I. under the supervision of <a href="https://jeya-maria-jose.github.io/">Dr. Jeya Maria Jose</a>.</p>
+                    <p>During my PhD, I interned at Microsoft Research under the supervision of <a href="https://www.linkedin.com/in/hoifung-poon-9559943/">Dr. Hoifung Poon</a> and at Microsoft A.I. under the supervision of <a href="https://jeya-maria-jose.github.io/">Dr. Jeya Maria Jose</a>.</p>
                     <p>Additionally, I am an editor for the Multimodal AI for Scientific Research chapter of the <a href="https://hai.stanford.edu/ai-index">AI Index</a> and a former student lead for <a href="https://ai4all.spcs.stanford.edu/">AI4ALL</a> at Stanford, where I led the Medical AI section.</p>  
                     <p>
                       <span id="work-focus"></span>
@@ -161,13 +162,14 @@
                     </p>
                   </td>
                   <td style="padding:20px 2.5%;width:30%;max-width:30%" class="profile-photo-cell">
-                    <a href="images/alejandro.jpg">
+                    <a class="xmas-photo" href="images/alejandro.jpg">
                       <img 
                         style="width:100%; max-width:100%; border-radius:50%;" 
                         alt="profile photo" 
                         src="images/alejandro.jpg" 
                         class="hoverZoomLink profile-photo" 
                         alt="Alejandro Lozano headshot">
+                      <img class="xmas-hat" src="images/xmas-hat.svg?v=1" alt="" aria-hidden="true">
                     </a>
                   </td>
                 </tr>
@@ -181,6 +183,7 @@
                 var src = 'images/MSR_INaOUT.jpg';
                 document.querySelectorAll('.profile-photo-mobile a, .profile-photo-cell a').forEach(function (link) {
                   link.href = src;
+                  link.classList.add('xmas-photo--group');
                   var img = link.querySelector('img');
                   if (img) {
                     img.src = src;
@@ -302,8 +305,10 @@
                 <tr bgcolor="#ffffff" class="paper-item">
                   <td style="padding:20px;width:32%;vertical-align:middle">
                     <div class="one paper-anim">
-                      <iframe id="biomedeureka-fig" class="fig-narrow" src="images/biomedeureka/overview.html?v=10" title="BiomedEureka: the model interacts with the patient population" scrolling="no" style="width:100%;height:auto;aspect-ratio:626/362;border:0;display:block;background:#fff"></iframe>
-                      <iframe id="biomedeureka-fig-wide" class="fig-wide" src="images/biomedeureka/overview.html?wide=1&v=6" title="BiomedEureka overview" scrolling="no" style="width:100%;height:120px;border:0;display:block;background:#fff"></iframe>
+                      <a class="paper-pdf" href="https://arxiv.org/pdf/2612.10515" target="_blank" rel="noopener" aria-label="Open PDF">
+                        <iframe id="biomedeureka-fig" class="fig-narrow" src="images/biomedeureka/overview.html?v=10" title="BiomedEureka: the model interacts with the patient population" scrolling="no" style="width:100%;height:auto;aspect-ratio:626/362;border:0;display:block;background:#fff"></iframe>
+                        <iframe id="biomedeureka-fig-wide" class="fig-wide" src="images/biomedeureka/overview.html?wide=1&v=6" title="BiomedEureka overview" scrolling="no" style="width:100%;height:120px;border:0;display:block;background:#fff"></iframe>
+                      </a>
                     </div>
                   </td>
                   <td style="padding:20px;width:68%;vertical-align:middle">
@@ -341,7 +346,9 @@
                 <tr bgcolor="#ffffff" class="paper-item">
                   <td style="padding:20px;width:32%;vertical-align:middle">
                     <div class="one">
-                      <img src='images/fig_mmbu_challenge.jpg' width="200" alt="MMBU challenge mosaic">
+                      <a class="paper-pdf" href="https://arxiv.org/pdf/2606.06696" target="_blank" rel="noopener" aria-label="Open PDF">
+                        <img src='images/fig_mmbu_challenge.jpg' width="200" alt="MMBU challenge mosaic">
+                      </a>
                     </div>
                   </td>
                   <td style="padding:20px;width:68%;vertical-align:middle">
@@ -385,7 +392,9 @@
                 <tr bgcolor="#ffffff" class="paper-item">
                   <td style="padding:20px;width:32%;vertical-align:middle">
                     <div class="one">
-                      <img src='images/fig_bioloom_fig2.png?v=2' width="200" alt="A sibling chart panel and an anchor microscopy panel from the same figure, linked as complementary">
+                      <a class="paper-pdf" href="https://arxiv.org/pdf/2611.33151" target="_blank" rel="noopener" aria-label="Open PDF">
+                        <img src='images/fig_bioloom_fig2.png?v=2' width="200" alt="A sibling chart panel and an anchor microscopy panel from the same figure, linked as complementary">
+                      </a>
                     </div>
                   </td>
                   <td style="padding:20px;width:68%;vertical-align:middle">
@@ -418,8 +427,10 @@
                 <tr bgcolor="#ffffff" class="paper-item">
                   <td style="padding:20px;width:32%;vertical-align:middle">
                     <div class="one">
-                      <img src='images/fig-biomedica.jpeg' width="200" alt="BIOMEDICA data map">
-                      <div class="fig-label">BIOMEDICA</div>
+                      <a class="paper-pdf" href="https://arxiv.org/pdf/2501.07171" target="_blank" rel="noopener" aria-label="Open PDF">
+                        <img src='images/fig-biomedica.jpeg' width="200" alt="BIOMEDICA data map">
+                        <div class="fig-label">BIOMEDICA</div>
+                      </a>
                     </div>
                   </td>
                   <td style="padding:20px;width:68%;vertical-align:middle">
@@ -446,7 +457,7 @@
                     <em>CVPR 2025</em>
                     <br>
                         <a href="https://minwoosun.github.io/biomedica-website/">project page</a> /
-                        <a href="https://arxiv.org/abs/2505.22787">paper</a>  / 
+                        <a href="https://arxiv.org/abs/2501.07171">paper</a>  / 
                         <a href="https://github.com/minwoosun/biomedica-etl">code</a> / 
                         <a href="https://huggingface.co/BIOMEDICA">data</a> 
                     <br>
@@ -459,8 +470,10 @@
                     <!-- Paper: SR -->
                    <tr bgcolor="#ffffff" class="paper-item">
                     <td style="padding:20px;width:32%;vertical-align:middle">
-                     <div class="one" >
-                          <img src='images/fig_medevidence_5a.svg?v=3' width="200" alt="Model accuracy as a function of evidence certainty">
+                    <div class="one">
+                      <a class="paper-pdf" href="https://arxiv.org/pdf/2505.22787" target="_blank" rel="noopener" aria-label="Open PDF">
+                        <img src='images/fig_medevidence_5a.svg?v=3' width="200" alt="Model accuracy as a function of evidence certainty">
+                      </a>
                     </div>
                     </td>
                     <td style="padding:20px;width:68%;vertical-align:middle">
@@ -479,7 +492,7 @@
                       <em>ICLR 2025</em>
                       <br>
                         <a href="https://zy-f.github.io/website-med-evidence/">project page</a> /
-                    <a href="https://arxiv.org/abs/2501.07171">paper</a> / 
+                    <a href="https://arxiv.org/abs/2505.22787">paper</a> / 
                     <a href="https://github.com/zy-f/med-evidence">code</a> / 
                     <a href="https://huggingface.co/datasets/clcp/med-evidence">data</a> 
 
@@ -496,7 +509,9 @@
                 <tr bgcolor="#ffffff" class="paper-item">
                   <td style="padding:20px;width:32%;vertical-align:middle">
                     <div class="one">
-                      <img src='images/fig_microvqa.png'   width="200">
+                      <a class="paper-pdf" href="assets/microvqa.pdf" target="_blank" rel="noopener" aria-label="Open PDF">
+                        <img src='images/fig_microvqa.png'   width="200">
+                      </a>
                     </div>
                   </td>
                   <td style="padding:20px;width:68%;vertical-align:middle">
@@ -547,7 +562,9 @@
                    <tr bgcolor="#ffffff" class="paper-item">
                     <td style="padding:20px;width:32%;vertical-align:middle">
                       <div class="one">
-                        <img src='images/tte.png'   width="200" style="padding-top: 25px;">
+                        <a class="paper-pdf" href="https://arxiv.org/pdf/2411.09361" target="_blank" rel="noopener" aria-label="Open PDF">
+                          <img src='images/tte.png'   width="200" style="padding-top: 25px;">
+                        </a>
                       </div>
                     </td>
                     <td style="padding:20px;width:68%;vertical-align:middle">
@@ -580,7 +597,9 @@
                       <tr bgcolor="#ffffff" class="paper-item">
                         <td style="padding:20px;width:32%;vertical-align:middle">
                           <div class="one">
-                            <img src='images/fig1_left-viddiff.jpg'   width="200">
+                            <a class="paper-pdf" href="https://arxiv.org/pdf/2503.07860" target="_blank" rel="noopener" aria-label="Open PDF">
+                              <img src='images/fig1_left-viddiff.jpg'   width="200">
+                            </a>
                           </div>
                         </td>
                         <td style="padding:20px;width:68%;vertical-align:middle">
@@ -614,11 +633,13 @@
                 <tr bgcolor="#ffffff" class="paper-item">
                   <td style="padding:20px;width:32%;vertical-align:middle">
                     <div class="one">
-                      <img src='images/fig_ubench.jpg'   width="200">
+                      <a class="paper-pdf" href="https://proceedings.neurips.cc/paper_files/paper/2024/file/36b31e1bb8ecd4f4081686448e9eff2d-Paper-Datasets_and_Benchmarks_Track.pdf" target="_blank" rel="noopener" aria-label="Open PDF">
+                        <img src='images/fig_ubench.jpg'   width="200">
+                      </a>
                     </div>
                   </td>
                   <td style="padding:20px;width:68%;vertical-align:middle">
-                    <a href="https://ale9806.github.io/uBench-website/">
+                    <a href="https://alejandro-lozano-dev.github.io/uBench-website/">
                     <span class="papertitle">Micro-Bench: A Vision-Language Benchmark for Microscopy Understanding</span>
                     </a>
                     <br>
@@ -632,7 +653,7 @@
                     <br>
                     <em>NeurIPS  2024</em>
                     <br>
-                    <a href="https://ale9806.github.io/uBench-website/">project page</a> / 
+                    <a href="https://alejandro-lozano-dev.github.io/uBench-website/">project page</a> / 
                     <a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/36b31e1bb8ecd4f4081686448e9eff2d-Abstract-Datasets_and_Benchmarks_Track.html">paper</a> /
                     <a href="https://github.com/yeung-lab/u-Bench">code</a> /
                     <a href="https://huggingface.co/datasets/jnirschl/uBench">data</a> 
@@ -650,7 +671,9 @@
                 <tr bgcolor="#ffffff" class="paper-item">
                   <td style="padding:20px;width:32%;vertical-align:middle">
                     <div class="one">
-                      <img src='images/medalign.png'   width="200" style="padding-top: -20px;">
+                      <a class="paper-pdf" href="https://arxiv.org/pdf/2308.14089" target="_blank" rel="noopener" aria-label="Open PDF">
+                        <img src='images/medalign.png'   width="200" style="padding-top: -20px;">
+                      </a>
                     </div>
                   </td>
                   <td style="padding:20px;width:68%;vertical-align:middle">
@@ -679,7 +702,9 @@
                 <tr bgcolor="#ffffff" class="paper-item">
                   <td style="padding:20px;width:32%;vertical-align:middle">
                     <div class="one">
-                      <img src='images/fig_clinfo_summary.svg' width="200" alt="Clinfo.ai pipeline: question, query, retrieve, filter, synthesize, answer with citations">
+                      <a class="paper-pdf" href="https://arxiv.org/pdf/2310.16146" target="_blank" rel="noopener" aria-label="Open PDF">
+                        <img src='images/fig_clinfo_summary.svg' width="200" alt="Clinfo.ai pipeline: question, query, retrieve, filter, synthesize, answer with citations">
+                      </a>
                     </div>
                   </td>
                   <td style="padding:20px;width:68%;vertical-align:middle">
@@ -708,7 +733,9 @@
                 <tr bgcolor="#ffffff" class="paper-item">
                   <td style="padding:20px;width:32%;vertical-align:middle">
                     <div class="one">
-                      <img src='images/fig_o2vae_rotation.webp' width="200" alt="A rotating cell changes a standard encoder's representation but not the O2-invariant encoder's">
+                      <a class="paper-pdf" href="https://www.nature.com/articles/s41467-024-45362-4.pdf" target="_blank" rel="noopener" aria-label="Open PDF">
+                        <img src='images/fig_o2vae_rotation.webp' width="200" alt="A rotating cell changes a standard encoder's representation but not the O2-invariant encoder's">
+                      </a>
                     </div>
                   </td>
                   <td style="padding:20px;width:68%;vertical-align:middle">
@@ -1044,6 +1071,8 @@
     </script>
     
     <!-- Visitor Map Script -->
+    <script src="assets/tz-locations.js"></script>
+    <script src="assets/world-map.js" defer></script>
     <script>
       // Initialize the map
       function initVisitorMap() {
@@ -1053,87 +1082,57 @@
           zoom: 2,
           minZoom: 2,
           maxZoom: 5,
-          worldCopyJump: true
+          maxBounds: [[-75, -200], [86, 200]]
         });
         
-        // Add a world map style (Carto light/dark to match the page theme)
-        const mapTiles = {
-          day: 'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',
-          night: 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png'
-        };
-        const tileOptions = {
-          attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, © <a href="https://carto.com/attributions">CARTO</a>',
-          maxZoom: 5,
-          subdomains: 'abcd'
-        };
-        let mapTileLayer = L.tileLayer(
-          window.__isNight && window.__isNight() ? mapTiles.night : mapTiles.day,
-          tileOptions
-        ).addTo(map);
+        // Draw the world from our own country outlines (no map service or API key).
+        // Colors come from stylesheet.css, so they follow day/night mode.
+        L.geoJSON(window.WORLD_MAP, {
+          interactive: false,
+          attribution: 'Map data: Natural Earth',
+          style: { className: 'map-land', weight: 0.7 }
+        }).addTo(map);
 
-        function applyMapTheme(night) {
-          map.removeLayer(mapTileLayer);
-          mapTileLayer = L.tileLayer(night ? mapTiles.night : mapTiles.day, tileOptions).addTo(map);
-        }
-        document.addEventListener('themechange', function (e) {
-          applyMapTheme(e.detail.night);
-        });
-        
-        // Get stored visitor locations
-        let visitorLocations = JSON.parse(localStorage.getItem('visitorLocations') || '[]');
-        
-        // Get current visitor's location
-        fetch('https://ipapi.co/json/')
-          .then(response => response.json())
-          .then(data => {
-            if (data.city && data.country_name) {
-              // Use city center coordinates instead of exact location
-              // Add small random offset to city center for privacy (within ~5km)
-              const cityLat = parseFloat(data.latitude) || 0;
-              const cityLng = parseFloat(data.longitude) || 0;
-              
-              // Add small random offset (approximately 0.05 degrees = ~5km)
-              const offsetLat = (Math.random() - 0.5) * 0.1;
-              const offsetLng = (Math.random() - 0.5) * 0.1;
-              
-              const location = {
-                lat: cityLat + offsetLat,
-                lng: cityLng + offsetLng,
-                city: data.city || 'Unknown',
-                country: data.country_name || 'Unknown',
-                timestamp: new Date().toISOString()
-              };
-              
-              // Check if this city already exists (same city and country)
-              const exists = visitorLocations.some(loc => 
-                loc.city === location.city && loc.country === location.country
-              );
-              
-              if (!exists) {
-                visitorLocations.push(location);
-                // Keep only last 500 locations to avoid localStorage limits
-                if (visitorLocations.length > 500) {
-                  visitorLocations = visitorLocations.slice(-500);
-                }
-                localStorage.setItem('visitorLocations', JSON.stringify(visitorLocations));
-              }
-            }
-            
-            // Plot all locations on the map
-            plotLocations(map, visitorLocations);
-          })
+        loadVisitors()
           .catch(error => {
-            console.error('Error fetching location:', error);
-            // Still plot existing locations even if current location fetch fails
-            plotLocations(map, visitorLocations);
-          });
+            console.warn('Shared visitor map unavailable, showing this visitor only:', error);
+            return [ownLocation()].filter(Boolean);
+          })
+          .then(locations => plotLocations(map, locations));
       }
-      
+
+      // Address of the shared visitor app (source in visitor-map/)
+      const VISITOR_API = '';
+
+      // Record this visit once per browser session, then return everyone's cities
+      async function loadVisitors() {
+        if (!VISITOR_API) throw new Error('VISITOR_API is not set');
+        let counted = false;
+        try { counted = sessionStorage.getItem('visitCounted') === '1'; } catch (e) {}
+        const response = await fetch(`${VISITOR_API}/visits`, { method: counted ? 'GET' : 'POST' });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const { locations } = await response.json();
+        try { sessionStorage.setItem('visitCounted', '1'); } catch (e) {}
+        return locations;
+      }
+
+      // Fallback: approximate this visitor's location from the browser's time zone
+      function ownLocation() {
+        let tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+        tz = (window.TZ_ALIASES && window.TZ_ALIASES[tz]) || tz;
+        const entry = window.TZ_LOCATIONS && window.TZ_LOCATIONS[tz];
+        if (!entry) return null;
+        const [lat, lng, country] = entry;
+        return { lat, lng, country, city: tz.split('/').pop().replace(/_/g, ' ') };
+      }
+
+      function countryName(code) {
+        try { return new Intl.DisplayNames(['en'], { type: 'region' }).of(code) || code; } catch (e) { return code; }
+      }
+
       function plotLocations(map, locations) {
-        // Update visitor count (count unique cities)
-        const uniqueCities = new Set(locations.map(loc => `${loc.city}, ${loc.country}`));
-        document.getElementById('visitor-count').textContent = uniqueCities.size;
-        
+        document.getElementById('visitor-count').textContent = locations.length;
+
         // Create a marker cluster group for better performance
         const markers = L.markerClusterGroup({
           maxClusterRadius: 80,
@@ -1142,23 +1141,26 @@
           zoomToBoundsOnClick: true,
           disableClusteringAtZoom: 4
         });
-        
-        // Add markers for each location (city-level)
+
+        // Add one marker per city
         locations.forEach(location => {
-          const marker = L.marker([location.lat, location.lng], {
-            title: `${location.city}, ${location.country}`
-          });
-          const popupText = `<b>${location.city}, ${location.country}</b><br>Visited: ${new Date(location.timestamp).toLocaleDateString()}`;
-          marker.bindPopup(popupText);
-          markers.addLayer(marker);
+          const place = `${location.city}, ${countryName(location.country)}`;
+          const popup = document.createElement('div');
+          const title = document.createElement('b');
+          title.textContent = place;
+          popup.append(title);
+          if (location.visits) {
+            popup.append(document.createElement('br'), `${location.visits} visit${location.visits === 1 ? '' : 's'}`);
+          }
+          markers.addLayer(L.marker([location.lat, location.lng], { title: place }).bindPopup(popup));
         });
-        
+
         map.addLayer(markers);
-        
+
         // Keep the map at world view (zoom level 2)
         map.setView([20, 0], 2);
       }
-      
+
       // Initialize map when page loads
       window.addEventListener('load', () => {
         // Small delay to ensure map container is rendered
